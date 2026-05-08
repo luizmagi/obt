@@ -1,0 +1,16 @@
+.header {
+    height: 60px;
+    padding: 0 16px;
+    background-color: #121B46;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #ffffff;
+}
+
+.input {
+    width: 300px;
+    min-width: 300px;
+    border-radius: 10px;
+    background-color: rgb(223, 223, 223);
+}

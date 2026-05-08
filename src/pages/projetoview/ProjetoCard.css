@@ -1,0 +1,7 @@
+.projeto-card {
+    cursor: pointer;
+    max-width: 220px;
+    padding: 20px;
+    background-color: #121B46;
+    color: white;
+}

@@ -1,0 +1,10 @@
+.projeto-view__grid-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./src/assets/projetos/papel-de-fundo.png");
+    background-size: 100%;
+    background-position: center;
+    background-repeat: none;
+    min-height: calc(100vh - 120px);
+}
